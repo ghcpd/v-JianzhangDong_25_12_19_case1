@@ -1,0 +1,41 @@
+Test Run Log
+==================================================
+Running case_1.py...
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_19_case1\grok-fast\v-JianzhangDong_25_12_19_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_19_case1\grok-fast\v-JianzhangDong_25_12_19_case1\app\data_loader.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+
+FAILED
+------------------------------
+Running case_2.py...
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_19_case1\grok-fast\v-JianzhangDong_25_12_19_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_19_case1\grok-fast\v-JianzhangDong_25_12_19_case1\app\text_processor.py", line 1, in <module>
+    import regex
+ModuleNotFoundError: No module named 'regex'
+
+FAILED
+------------------------------
+Running case_3.py...
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_19_case1\grok-fast\v-JianzhangDong_25_12_19_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_19_case1\grok-fast\v-JianzhangDong_25_12_19_case1\app\visualizer.py", line 1, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+FAILED
+------------------------------
