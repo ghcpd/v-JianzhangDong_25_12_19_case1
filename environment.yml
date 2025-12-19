@@ -1,0 +1,18 @@
+name: project-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - numpy=2.3.3
+  - pandas=2.3.2
+  - matplotlib=3.8.1
+  - requests=2.31.0
+  - pyyaml=6.0
+  - scipy=1.11.3
+  - regex=2024.11.1
+  - tqdm=4.66.1
+  - lxml=4.9.3
+  - typing_extensions=4.9.0
+  - pip
+  - pip:
+    - -r file:requirements.txt
