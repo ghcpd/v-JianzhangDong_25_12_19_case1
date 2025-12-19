@@ -1,0 +1,13 @@
+.venv/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+.venv/*
+# Backup and local files
+requirements_backup.txt
+# Editor directories
+.vscode/
+.idea/
