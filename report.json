@@ -1,0 +1,74 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "package": "numpy",
+      "original_version": "1.24.0",
+      "updated_version": "2.3.5",
+      "reason": "Selected a numpy release available for Python 3.14 (previous choice was not published for this interpreter); ensures compatibility with pandas and other packages."
+    },
+    {
+      "id": 2,
+      "package": "pandas",
+      "original_version": "1.5.0",
+      "updated_version": "2.3.3",
+      "reason": "Use a pandas release with prebuilt wheels for Python 3.14 on Windows to avoid long source builds; keeps to the 2.x stable series (2.3.3 is available for this interpreter)."
+    },
+    {
+      "id": 3,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "3.7.2",
+      "reason": "Update to a recent stable patch release to avoid known bugs in older plotting code paths."
+    },
+    {
+      "id": 4,
+      "package": "requests",
+      "original_version": "2.25.0",
+      "updated_version": "2.31.0",
+      "reason": "2.25.0 contains known security issues; 2.31.x is a secure, maintained series."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "6.0",
+      "reason": "PyYAML 5.x had security concerns around unsafe loaders; 6.x includes fixes and improved safety defaults."
+    },
+    {
+      "id": 6,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "1.11.3",
+      "reason": "Brings performance and compatibility fixes for modern Python interpreters."
+    },
+    {
+      "id": 7,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2023.10.23",
+      "reason": "Older package versions may lack bug fixes; update to a maintained release."
+    },
+    {
+      "id": 8,
+      "package": "tqdm",
+      "original_version": "4.32.0",
+      "updated_version": "4.65.0",
+      "reason": "Minor updates add fixes and improved compatibility with recent Python versions."
+    },
+    {
+      "id": 9,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "4.9.3",
+      "reason": "Security and parsing fixes across multiple releases; update to a maintained patch release."
+    },
+    {
+      "id": 10,
+      "package": "typing_extensions",
+      "original_version": "3.7.4",
+      "updated_version": "4.7.1",
+      "reason": "Old typing_extensions may be incompatible with Python 3.14 typing backports; pin a recent stable version."
+    }
+  ]
+}
